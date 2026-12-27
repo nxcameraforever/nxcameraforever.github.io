@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NX Manager</title>
+<meta name="description" content="An unofficial modified version of Camera Manager, last updated in 2018, that works on the latest Android phones of 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NX Manager">
+<meta property="og:description" content="An unofficial modified version of Camera Manager, last updated in 2018, that works on the latest Android phones of 2027.">
+<meta property="og:url" content="https://nxcameraforever.github.io/en/">
+<meta property="og:image" content="https://nxcameraforever.github.io/assets/screenshots/en/09_main.png">
+<link rel="canonical" href="https://nxcameraforever.github.io/en/">
+<link rel="alternate" hreflang="ko" href="https://nxcameraforever.github.io/">
+<link rel="alternate" hreflang="en" href="https://nxcameraforever.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://nxcameraforever.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://nxcameraforever.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://nxcameraforever.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://nxcameraforever.github.io/en/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" integrity="sha384-GIdEBaqGN9mNkDkMkzMHW8EKUqtpPIe/sLj1X7DIrnc9uPtLROJgmuDlh+3rBw0j" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="bar">
+<a href="./"><img src="../assets/logo.svg" width="160" height="24" alt="NX Manager"></a>
+<nav aria-label="Main menu"><a href="#features">Features</a><a href="#install">Install</a><a href="#limits">Limitations</a><a href="guide.html">Full guide</a></nav>
+<details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.5 9h17M3.5 15h17"/></svg><span lang="en">Language</span></summary><ul><li><a href="../" lang="ko" hreflang="ko">한국어</a></li><li><a href="../en/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li></ul></details>
+</div>
+<div class="split">
+<div class="say"><h1>Reconnect your NX camera<br>to the phone you use today</h1><p>An unofficial modified version of Camera Manager, last updated in 2018, <br>that works on the latest Android phones of 2027.</p>
+<div class="cta"><a href="#install">How to install</a><a href="guide.html">Full guide</a></div></div>
+<div class="phones"><div class="phone"><img src="../assets/screenshots/en/12_viewfinder.jpg" width="540" height="1070" alt="Remote Viewfinder"></div><div class="phone"><img src="../assets/screenshots/en/09_main.png" width="540" height="1070" alt="Main screen"></div></div>
+</div>
+</div></header>
+<main>
+<section class="band" id="features"><div class="in">
+<h2>The camera's mobile features work again</h2><p class="sub">The app handles everything from Bluetooth pairing to joining the camera's Wi-Fi.</p>
+<div class="feats"><div><div class="phone"><img src="../assets/screenshots/en/11_mobilelink.jpg" width="540" height="1070" loading="lazy" alt="MobileLink"></div><h3>MobileLink</h3><p>Pick photos on the camera and save them to your phone. Press, hold and drag to select many at once. Sharing photos to other apps does not break the connection to the camera.</p></div><div><div class="phone"><img src="../assets/screenshots/en/04_quicktransfer.png" width="540" height="1070" loading="lazy" alt="Quick Transfer"></div><h3>Quick Transfer</h3><p>A small copy of each photo you take is sent to your phone automatically. Download only the originals you need, or ignore Quick Transfer in the settings.</p></div><div><div class="phone"><img src="../assets/screenshots/en/12_viewfinder.jpg" width="540" height="1070" loading="lazy" alt="Remote Viewfinder"></div><h3>Remote Viewfinder</h3><p>Watch live view on your phone, adjust the exposure, and shoot photos and video.</p></div><div><div class="phone"><img src="../assets/screenshots/en/13_bluetooth_shutter.png" width="540" height="1070" loading="lazy" alt="Bluetooth Shutter"></div><h3>Bluetooth Shutter</h3><p>Use your phone as a wireless shutter release, with a choice of press, press and hold with a timer, or an interval shutter that shoots automatically at set intervals.</p></div></div>
+</div></section>
+<section class="band panel" id="changes"><div class="in">
+<h2>What blocked the original is fixed</h2><p class="sub">The official 1.8.00 app on a current phone, compared with this version.</p>
+<dl class="pairs"><div><dt>Installation</dt><dd class="old"><small>Original</small>32-bit only, so current phones refuse it</dd><dd><small>Modified version</small>Runs as 64-bit. You install a single APK</dd></div><div><dt>Camera Wi-Fi</dt><dd class="old"><small>Original</small>Automatic connection always fails; you pick the network yourself</dd><dd><small>Modified version</small>The app joins automatically and ties only its own traffic to the camera's Wi-Fi</dd></div><div><dt>Reconnecting</dt><dd class="old"><small>Original</small>Looks for the camera only while the app is on screen</dd><dd><small>Modified version</small>Unless you exit the app, reconnects 15 to 25 seconds after the camera is turned on, even with the screen off</dd></div><div><dt>Video</dt><dd class="old"><small>Original</small>The screen closes after 5 seconds</dd><dd><small>Modified version</small>Recording starts and stops correctly</dd></div><div><dt>Location tagging</dt><dd class="old"><small>Original</small>The app closes if the permission is missing or location is off</dd><dd><small>Modified version</small>The app stays open and remembers the setting</dd></div><div><dt>Permissions</dt><dd class="old"><small>Original</small>Asks for permissions it never uses, such as reading your phone number</dd><dd><small>Modified version</small>Uses only location, storage and notifications</dd></div></dl>
+<p class="more"><a href="guide.html#changes">See everything that changed</a></p>
+</div></section>
+<section class="band" id="install"><div class="in">
+<h2>Download it on your phone and install it</h2><p class="sub">The installer (APK) is on GitHub Releases. You do not need a PC.</p>
+<p class="get"><a href="https://github.com/nxcameraforever/nxmanager/releases/latest">Get the latest version</a></p>
+<div class="cols"><div><h3>What you need</h3><ul><li>A 64-bit Android phone with Android 10 or later</li><li>A Samsung NX1 or NX500 camera</li></ul></div>
+<div><h3>Steps</h3><ol><li>On your phone, tap “Get the latest version” above and download <code>NXManager-&lt;version&gt;.apk</code>.</li><li>If the official Samsung Camera Manager is installed, uninstall it first.</li><li>Install the APK. If Play Protect shows a warning, choose to install anyway.</li><li>Turn on location and Bluetooth, and set the app's battery usage to Unrestricted.</li></ol><p class="more"><a href="guide.html#install">Read the full installation guide</a></p></div></div>
+</div></section>
+<section class="band limits" id="limits"><div class="in">
+<h2>Known limitations</h2>
+<ul><li>The Play Protect warning at installation cannot be removed.</li><li>Location tagging records where the camera connected over Bluetooth. After moving, turn the camera off and on.</li><li>Pro Suggest Market is unavailable because Samsung's server is closed.</li><li>Use alongside devices that need the official Accessory Service, such as a Galaxy Watch, has not been tested.</li></ul>
+</div></section>
+</main>
+<footer class="band"><div class="in">
+<p>An unofficial, free fan project unrelated to Samsung Electronics. Samsung Camera Manager and Samsung Accessory Service are copyrighted by Samsung Electronics. Use at your own risk. The NX logo is a trademark of Samsung Electronics. It is used to identify the cameras this app is for and does not imply approval by or affiliation with Samsung Electronics.</p>
+<p>The live view player uses <a href="https://ffmpeg.org/">FFmpeg</a> (LGPL).</p>
+<p><a href="guide.html">Full guide</a> · <a href="https://github.com/nxcameraforever">GitHub</a></p>
+</div></footer>
+<script>
+document.addEventListener('click', function (e) { var d = document.querySelector('.lang'); if (!d.contains(e.target)) d.open = false; });
+document.addEventListener('keydown', function (e) { var d = document.querySelector('.lang'); if (e.key === 'Escape' && d.open) { d.open = false; d.firstChild.focus(); } });
+</script>
+</body>
+</html>
